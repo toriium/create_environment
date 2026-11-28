@@ -1,6 +1,7 @@
 [tools]
 checkov = "latest"
 eza = "latest"
+gcloud = "latest"
 go = "latest"
 hadolint = "latest"
 helm = "latest"

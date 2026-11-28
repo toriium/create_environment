@@ -1,5 +1,5 @@
-cp -r .config/mise create_environment/.config/
-cp -r .config/fish create_environment/.config
+cp -r ~/.config/mise create_environment/.config
+cp -r ~/.config/fish create_environment/.config
 
 DBeaver
 cp -r ~/.local/share/DBeaverData/workspace6/General/.dbeaver/ ~/Documents/Backup/
